@@ -1,0 +1,11 @@
+# 사이트 기본 설정
+title: "Jae-Yoon Jung"
+description: "Jae-Yoon Jung (정재윤), Professor, Kyung Hee University"
+url: "https://jjyjung.github.io"
+baseurl: ""
+# "bom|" 은 엑셀에서 저장한 CSV(UTF-8)도 바르게 읽기 위한 설정입니다. 지우지 마세요.
+encoding: "bom|utf-8"
+exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}

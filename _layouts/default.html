@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}Jae-Yoon Jung, Ph.D.</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="{{ '/' | relative_url }}">Jae-Yoon Jung</a>
+    <nav>
+      {%- assign menu = "Home:/,About Me:/professor.html,Research:/research.html,Publication:/publication.html,Link:/link.html" | split: "," -%}
+      {%- for m in menu -%}
+      {%- assign p = m | split: ":" -%}
+      {%- assign u = page.url | replace: "/index.html", "/" %}
+      <a href="{{ p[1] | relative_url }}"{% if u == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="wrap">
+  <a href="http://iai.khu.ac.kr/">IAI Lab.</a>
+  <a href="http://ie.khu.ac.kr/">Dept. of Industrial Engineering</a>
+  <a href="http://eng.khu.ac.kr/">College of Engineering</a>
+  <a href="http://www.khu.edu/">Kyung Hee University</a>
+</footer>
+</body>
+</html>

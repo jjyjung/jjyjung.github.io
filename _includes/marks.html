@@ -1,0 +1,11 @@
+{%- comment -%} _이름_ 은 밑줄, **글자** 는 굵게 바꿉니다. {%- endcomment -%}
+{%- assign bs = include.text | escape | split: "**" -%}
+{%- for b in bs -%}
+{%- assign bi = forloop.index0 | modulo: 2 -%}
+{%- if bi == 1 -%}<b>{%- endif -%}
+{%- if include.underline -%}
+{%- assign us = b | split: "_" -%}
+{%- for s in us -%}{%- assign ui = forloop.index0 | modulo: 2 -%}{%- if ui == 1 -%}<u>{{ s }}</u>{%- else -%}{{ s }}{%- endif -%}{%- endfor -%}
+{%- else -%}{{ b }}{%- endif -%}
+{%- if bi == 1 -%}</b>{%- endif -%}
+{%- endfor -%}

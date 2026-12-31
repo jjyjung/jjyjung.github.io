@@ -1,0 +1,20 @@
+---
+title: Link
+---
+<h1>Links</h1>
+{%- assign soc = site.data.links | where: "group", "societies" -%}
+{%- assign sea = site.data.links | where: "group", "search" %}
+<h2>Korean IS Conferences and Journals</h2>
+<p>정보시스템 분야의 국내 주요 학회 및 학술지입니다.</p>
+<ul class="links">
+{%- for l in soc %}
+<li><a href="{{ l.url | escape }}">{{ l.name | escape }}</a>{% if l.journal %} <span class="muted">{{ l.journal | escape }}</span>{% endif %}</li>
+{%- endfor %}
+</ul>
+<h2>Research Search Engines</h2>
+<p>상세한 논문 검색은 아래를 이용할 수 있습니다.</p>
+<ul class="links">
+{%- for l in sea %}
+<li><a href="{{ l.url | escape }}">{{ l.name | escape }}</a></li>
+{%- endfor %}
+</ul>

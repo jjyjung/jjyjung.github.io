@@ -1,0 +1,7 @@
+<ul class="dated">
+{%- assign g = include.list[0].group -%}
+{%- for r in include.list -%}{%- if r.description %}
+<li{% if r.group != g %} class="gap"{% endif %}><span class="when">{% if r.period %}{% include date.html d=r.period %}{% else %}{{ r.year }}{% if r.month %}.{{ r.month }}{% endif %}{% endif %}</span> <span>{{ r.description | escape }}</span></li>
+{%- assign g = r.group -%}
+{%- endif -%}{%- endfor %}
+</ul>

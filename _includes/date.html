@@ -1,0 +1,2 @@
+{%- comment -%} 2019.10. 처럼 끝에 붙인 점을 화면에서는 뺍니다. {%- endcomment -%}
+{%- assign d = include.d | append: "|" | replace: ".|", "" | replace: "|", "" -%}{{ d | escape }}{%- comment -%}{%- endcomment -%}

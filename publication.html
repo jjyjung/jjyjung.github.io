@@ -1,0 +1,15 @@
+---
+title: Publication
+---
+<h1>Publications</h1>
+<p class="muted">Underline indicates an IAI lab member, and asterisk the corresponding author.</p>
+<p class="jump"><a href="#ij">International Journal</a> <a href="#ic">International Conference</a> <a href="#kr">Domestic Journal</a> <a href="#kc">Domestic Conference</a></p>
+
+<h2 id="ij">International Journal</h2>
+{% include publications.html list=site.data.journals_international %}
+<h2 id="ic">International Conference</h2>
+{% include publications.html list=site.data.conferences_international %}
+<h2 id="kr">Domestic Journal</h2>
+{% include publications.html list=site.data.journals_domestic %}
+<h2 id="kc">Domestic Conference</h2>
+{% include publications.html list=site.data.conferences_domestic %}

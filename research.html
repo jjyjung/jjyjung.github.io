@@ -1,0 +1,87 @@
+---
+title: Research
+---
+<h1>Research</h1>
+<h2>Research Projects</h2>
+<p class="muted">Bold indicates an ongoing project.</p>
+<ol class="items">
+{%- for p in site.data.projects -%}{%- if p.title %}
+{%- assign on = p.ongoing | strip | upcase %}
+<li>{% if on == "Y" %}<b>{% endif %}"{{ p.title | escape }}", {% include date.html d=p.period %}, {% if p.program %}{{ p.program | escape }}, {% endif %}{{ p.funder | escape }}.{% if on == "Y" %}</b>{% endif %}</li>
+{%- endif -%}{%- endfor %}
+</ol>
+
+<h2>Invited Talks</h2>
+<ol class="items">
+{%- for t in site.data.talks -%}{%- if t.title %}
+<li>"{{ t.title | escape }}", {{ t.venue | escape }}, {% include date.html d=t.date %}.</li>
+{%- endif -%}{%- endfor %}
+</ol>
+
+<h2>Books</h2>
+<ol class="items">
+{%- for b in site.data.books -%}{%- if b.title %}
+<li>"{{ b.title | escape }}", {{ b.publisher | escape }}, {% include date.html d=b.date %}.
+{%- if b.note %} {{ b.note | escape }}{% endif %}
+{%- if b.link1 %} [<a href="{{ b.link1 | escape }}">{{ b.link1_name | escape }}</a>]{% endif %}
+{%- if b.link2 %} [<a href="{{ b.link2 | escape }}">{{ b.link2_name | escape }}</a>]{% endif %}</li>
+{%- endif -%}{%- endfor %}
+</ol>
+
+<h2>Technology Transfer</h2>
+<ol class="items">
+{%- for t in site.data.technology_transfer -%}{%- if t.title %}
+<li>"{{ t.title | escape }}", {{ t.company | escape }}, {% include date.html d=t.date %}.</li>
+{%- endif -%}{%- endfor %}
+</ol>
+
+<h2>Patents Granted</h2>
+<ol class="items">
+{%- for p in site.data.patents -%}{%- if p.title %}
+<li>{{ p.type | escape }}, {% include date.html d=p.date %}, {{ p.number | escape }} ({{ p.status | escape }}), "{{ p.title | escape }}"</li>
+{%- endif -%}{%- endfor %}
+</ol>
+
+<h2>Research Interests</h2>
+<p>Our current research areas at <a href="https://iai.khu.ac.kr/research">Industrial AI Lab</a> include:</p>
+<ul>
+<li><b>Production AI</b>: scheduling, dispatching, and inventory intelligence for semiconductor fabs
+  <ul>
+    <li>Fab scheduling and dispatching</li>
+    <li>Detection and resolution of production bottlenecks</li>
+    <li>Inventory optimization in automated storage and retrieval systems (AS/RS)</li>
+  </ul>
+</li>
+<li><b>Manufacturing AI</b>: quality, fault detection, and predictive maintenance
+  <ul>
+    <li>Quality control and defect detection</li>
+    <li>Fault detection and classification (FDC) of equipment</li>
+    <li>Equipment health prediction and remaining useful life (PHM)</li>
+  </ul>
+</li>
+<li><b>Human-AI Interfaces</b>: connecting human intent with machine intelligence
+  <ul>
+    <li>Human-AI interaction (HAI) using large and small language models</li>
+    <li>EEG-based brain-computer interfaces (BCI)</li>
+    <li>Brain-AI interfaces (BAI) combining EEG signals with language models</li>
+  </ul>
+</li>
+<li><b>Generative AI &amp; Foundation Models</b>: LLMs and retrieval-augmented generation (RAG) for industrial data
+  <ul>
+    <li>Digital intelligent assistants (DIA) using RAG and fine-tuning</li>
+    <li>Table-augmented generation (TAG) using Text-to-SQL</li>
+    <li>Foundation models for manufacturing</li>
+  </ul>
+</li>
+</ul>
+<p>Our research methods include:</p>
+<ul>
+<li><b>eXplainable AI (XAI)</b>
+</li>
+<li><b>Domain Generalization and Adaptation (DGA)</b> for manufacturing AI and brain-AI interfaces
+</li>
+<li><b>Human-Centered AI (HCAI)</b>
+</li>
+<li><b>Process Mining</b>: discovering, monitoring, and improving processes from event logs
+</li>
+</ul>

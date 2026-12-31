@@ -1,0 +1,21 @@
+<ol class="items">
+{%- for p in include.list -%}{%- if p.title %}
+<li>{% include marks.html text=p.authors underline=true %}, "{{ p.title | escape }}", <i>{{ p.venue | escape }}</i>
+{%- if p.details %}, {{ p.details | escape }}{% endif %}.
+{%- if p.index %} ({% include marks.html text=p.index %}){% endif %}
+{%- if p.ack %} (Ack: {{ p.ack | escape }}){% endif %}
+{%- if p.award %} (<b>{{ p.award | escape }}</b>){% endif %}
+{%- if p.note %} {% include marks.html text=p.note %}{% endif %}
+{%- if p.doi %} [<a href="{{ p.doi | escape }}">doi</a>]{% endif %}
+{%- if p.link %} [<a href="{{ p.link | escape }}">link</a>]{% endif %}
+{%- if p.pdf %}
+{%- comment -%} paper 폴더에 아직 없는 PDF는 예전 학교 서버 주소로 연결합니다. {%- endcomment -%}
+{%- assign pdf = p.pdf | strip -%}
+{%- assign first = pdf | slice: 0, 7 -%}
+{%- if first == "/paper/" -%}
+{%- assign f = site.static_files | where: "path", pdf | first -%}
+{%- unless f -%}{%- assign pdf = pdf | prepend: "http://web.khu.ac.kr/~jung" -%}{%- endunless -%}
+{%- endif %} [<a href="{{ pdf | escape }}">pdf</a>]{% endif %}
+{%- if p.pdf2 %} [<a href="{{ p.pdf2 | escape }}">pdf</a>]{% endif %}</li>
+{%- endif -%}{%- endfor %}
+</ol>
