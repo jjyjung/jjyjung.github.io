@@ -18,6 +18,5 @@ h2 { font-size:1.2rem; margin:40px 0 12px; padding-bottom:6px; border-bottom:1px
 .dated li { display:grid; grid-template-columns:9.5em 1fr; gap:12px; } .when { color:var(--muted); }
 .links li { padding:8px 0; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 20px; }
 .cards li { display:flex; gap:20px; padding:12px 0; border-bottom:1px solid var(--line); } .cards a { font-weight:600; min-width:7em; } .cards span { color:var(--muted); }
-.profile { display:flex; gap:28px; align-items:flex-start; } .photo { max-width:100%; height:auto; } .profile .photo { width:160px; flex:none; }
 footer.wrap { display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:56px; padding-top:16px; padding-bottom:32px; border-top:1px solid var(--line); font-size:.88rem; }
-@media (max-width:600px) { .profile { flex-direction:column; } .dated li { grid-template-columns:1fr; gap:0; } }
+@media (max-width:600px) { .dated li { grid-template-columns:1fr; gap:0; } }

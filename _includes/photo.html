@@ -1,3 +1,0 @@
-{%- comment -%} 사진 파일이 저장소에 있을 때만 보여 줍니다. {%- endcomment -%}
-{%- assign f = site.static_files | where: "path", include.file | first -%}
-{%- if f -%}<img class="photo" src="{{ include.file | relative_url }}" alt="{{ include.alt }}">{%- endif -%}
