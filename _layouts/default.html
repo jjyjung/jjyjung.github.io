@@ -12,7 +12,7 @@
   <div class="wrap">
     <a class="name" href="{{ '/' | relative_url }}">Jae-Yoon Jung</a>
     <nav>
-      {%- assign menu = "Home:/,About Me:/professor.html,Research:/research.html,Publication:/publication.html,Link:/link.html" | split: "," -%}
+      {%- assign menu = "Research:/research.html,Publication:/publication.html,Link:/link.html" | split: "," -%}
       {%- for m in menu -%}
       {%- assign p = m | split: ":" -%}
       {%- assign u = page.url | replace: "/index.html", "/" %}

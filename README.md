@@ -17,15 +17,15 @@
 | Research: 저서 | `books.csv` |
 | Research: 기술이전 | `technology_transfer.csv` |
 | Research: 특허 | `patents.csv` |
-| About Me: 학력 | `education.csv` |
-| About Me: 경력 | `experience.csv` |
-| About Me: 학회 회원과 이사 | `memberships.csv` |
-| About Me: 편집위원 | `editorial_boards.csv` |
-| About Me: 학술대회 활동 | `conference_activities.csv` |
-| About Me: 수상 | `awards.csv` |
+| 첫 화면: 학력 | `education.csv` |
+| 첫 화면: 경력 | `experience.csv` |
+| 첫 화면: 학회 회원과 이사 | `memberships.csv` |
+| 첫 화면: 편집위원 | `editorial_boards.csv` |
+| 첫 화면: 학술대회 활동 | `conference_activities.csv` |
+| 첫 화면: 수상 | `awards.csv` |
 | Link | `links.csv` |
 
-소개글은 `professor.html`, 연구 관심분야는 `research.html` 맨 아래에 있습니다.
+소개글은 `index.html`(첫 화면), 연구 관심분야는 `research.html` 맨 아래에 있습니다.
 
 ## 입력 규칙
 
